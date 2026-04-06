@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there, I'm Ashu Prajapati! 👋
+### Aspiring Data Scientist | Python & Machine Learning Enthusiast
 
-<!--
-**akku2308/akku2308** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a passionate Data Science learner currently at a **Beginner-to-Intermediate** level. I enjoy turning complex data into actionable insights and building predictive models.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ My Data Science Toolbox
+
+*   **Languages:** Python (Pandas, NumPy, Matplotlib, Seaborn), SQL
+*   **Machine Learning:** Scikit-learn (Regression, Classification, Clustering)
+*   **Tools:** Jupyter Notebooks, Git/GitHub, Excel
+
+---
+
+### 🚀 Featured Projects
+*   **Exploratory Data Analysis (EDA) & Data Visualization**: Created detailed analysis using 5+ different graph types (Scatter plots, Box plots, Histograms) to find hidden patterns and outliers in the dataset.
+*   **Data Cleaning & Insights**: Focused on processing raw data to make it model-ready and extracting meaningful business insights.
+
+---
+
+### 📊 GitHub Stats
+![Ashu's GitHub stats](https://vercel.app)
+![Top Langs](https://vercel.app)
+
+---
+
+### 📫 Let's Connect!
+*   **LinkedIn:** (www.linkedin.com/in/ashish-prajapat-98984a300)
+*   **Email:** ashuprajapat803@gmail.com
+
+---
+
