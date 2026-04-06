@@ -1,4 +1,4 @@
-# Hi there, I'm Ashu Prajapati! 👋
+# Hi there, I'm Ashish Prajapat! 👋
 ### Aspiring Data Scientist | Python & Machine Learning Enthusiast
 
 I am a passionate Data Science learner currently at a **Beginner-to-Intermediate** level. I enjoy turning complex data into actionable insights and building predictive models.
